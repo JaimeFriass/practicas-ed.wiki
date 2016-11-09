@@ -1,2 +1,2 @@
-Welcome to the practicas-ed wiki!
+Welcome to the practicas-ed wiki!  
 Hola
